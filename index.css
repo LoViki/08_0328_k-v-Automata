@@ -1,0 +1,59 @@
+
+main{
+    display: block;
+    width: 300px;
+    margin: auto;
+}
+
+.form-group{
+    display: grid;
+    grid-template-columns: 1fr;
+    /* border: none;
+    border-radius: 12px; */
+    /* width: 90%;
+    margin: auto; */
+}
+
+#gombok{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    width: 100%;
+}
+
+#action{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+#kavek{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    width: 100%;
+    margin: auto;
+    margin-top: 40px;
+}
+
+.kivalasztott{
+    background-color: tomato;
+}
+
+button{
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#rendeles{
+    background-color: lightgreen;
+}
+
+#egyenlegsor{
+    width: 100%;
+}
+
+
+
